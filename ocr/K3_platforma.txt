@@ -1,0 +1,10 @@
+Skup podataka za prepoznavanje napisanih slovnih oznaka se nalazi u folderu data.
+Potrebno je samostalno i programski definisati skup podataka za treniranje na osnovu dostupnih slika.
+Prilikom definisanja skupa podataka za treniranje zabranjeno je čuvanje novih slika na platformi.
+Samo treniranje modela se mora izvršavati na platformi. data/texts.csv sadrži tačno rešenje za svaku sliku.
+Prilikom izrade zadatka, koristiti vrednosti iz ovog fajla kao referentne.
+Kreirati rešenje koje će ostvariti najmanji zbir rastojanja između tačnih i prepoznatih slovnih oznaka svih slika.
+Pod kreiranim rešenjem se podrazumeva kod koji će izvršavati iste operacije nad svakoj od prisutnih slika (npr. nije dozvoljeno različito pretprocesiranje pojedinačnih slika).
+Opis računanja rastojanje za jednu sliku dat je u PDF-u okačenom na Canvas platformi.
+Za najveći broj bodova (22) potrebno je ostvariti zbir rastojanja < 6.
+Maksimalno dozvoljeno vreme izvršavanja rešenja na platformi je 5 minuta.
